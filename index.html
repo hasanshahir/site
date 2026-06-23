@@ -1,0 +1,831 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digivolve — Digital Growth Agency for Startups & SMEs</title>
+    <!-- Meta Tags for SEO -->
+    <meta name="description" content="Digivolve is a digital marketing and development agency built for startups and SMEs. Get fast turnaround and clear pricing for websites, branding, and marketing.">
+    <meta name="keywords" content="digital agency, web development, branding, graphic design, social media marketing, wordpress, app development, startups, SMEs">
+    <meta name="author" content="Digivolve">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Digivolve — Digital Growth Agency for Startups & SMEs">
+    <meta property="og:description" content="Helping your business digivolve with premium web development, branding, and social media marketing. Simple pricing. Fast turnaround.">
+    <meta property="og:image" content="assets/logo.jpg">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Theme Initialization Script to Prevent FOUC -->
+    <script>
+        (function() {
+            const theme = localStorage.getItem('theme');
+            if (theme === 'dark' || (!theme && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+                document.documentElement.classList.add('dark-mode');
+            } else {
+                document.documentElement.classList.remove('dark-mode');
+            }
+        })();
+    </script>
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <header class="navbar-header" id="navbar">
+        <div class="navbar-container">
+            <a href="#hero" class="logo-link">
+                <div class="logo-wrapper">
+                    <img src="assets/logo.jpg" alt="Digivolve Logo" class="logo-img">
+                    <span class="logo-text">Digivolve</span>
+                </div>
+            </a>
+            
+            <!-- Theme Toggle Button -->
+            <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle Light/Dark Theme">
+                <!-- Sun Icon (visible in dark mode) -->
+                <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="5"></circle>
+                    <line x1="12" y1="1" x2="12" y2="3"></line>
+                    <line x1="12" y1="21" x2="12" y2="23"></line>
+                    <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                    <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                    <line x1="1" y1="12" x2="3" y2="12"></line>
+                    <line x1="21" y1="12" x2="23" y2="12"></line>
+                    <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                    <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                </svg>
+                <!-- Moon Icon (visible in light mode) -->
+                <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                </svg>
+            </button>
+            
+            <!-- Mobile Menu Toggle Button -->
+            <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Navigation Menu" aria-controls="nav-menu" aria-expanded="false">
+                <span class="hamburger-bar"></span>
+                <span class="hamburger-bar"></span>
+                <span class="hamburger-bar"></span>
+            </button>
+            
+            <!-- Navigation Links -->
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#process" class="nav-link">Our Process</a></li>
+                    <li><a href="#work-section" class="nav-link">Our Work</a></li>
+                    <li><a href="#why-us" class="nav-link">Why Us</a></li>
+                    <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+                    <li><a href="#contact" class="nav-link-cta">Chat on WhatsApp</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <div class="badge">Digital Agency for Startups & SMEs</div>
+                    <h1 class="hero-title">
+                        Helping your business <span class="text-gradient">digivolve</span>
+                    </h1>
+                    <p class="hero-description">
+                        We build high-performance websites, premium branding, and result-oriented marketing campaigns that convert visitors into loyal clients. Simple pricing. Fast turnaround. Zero jargon.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="https://wa.me/923330405008" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                            <!-- WhatsApp Icon SVG -->
+                            <svg class="btn-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" fill="currentColor">
+                                <path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7 .9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/>
+                            </svg>
+                            Get a Free Consultation
+                        </a>
+                        <a href="#services" class="btn btn-secondary">Explore Services</a>
+                    </div>
+                    <div class="hero-trust">
+                        <span class="trust-text">Focused on what matters:</span>
+                        <div class="trust-badges">
+                            <span class="trust-badge">
+                                <svg class="trust-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                                Clear Pricing
+                            </span>
+                            <span class="trust-badge">
+                                <svg class="trust-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                                Fast Turnaround
+                            </span>
+                            <span class="trust-badge">
+                                <svg class="trust-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                                Zero Jargon
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Pulsing Scroll Down Indicator -->
+            <div class="scroll-down-indicator" id="scroll-down-indicator" onclick="document.getElementById('services').scrollIntoView({ behavior: 'smooth' });">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M19 14l-7 7m0 0l-7-7m7 7V3" />
+                </svg>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="services-section">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-subtitle">What We Do</span>
+                    <h2 class="section-title">Services Built to Scale Your Startup</h2>
+                    <p class="section-description">
+                        No bloated retainers. Just high-quality, targeted services designed to get your business noticed and growing.
+                    </p>
+                </div>
+                
+                <div class="services-grid">
+                    <!-- Service 1 -->
+                    <div class="service-card">
+                        <div class="service-icon-wrapper">
+                            <!-- Graphic Design SVG -->
+                            <svg class="service-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                            </svg>
+                        </div>
+                        <h3 class="service-card-title">Graphic Design</h3>
+                        <p class="service-card-text">
+                            High-converting landing page assets, marketing collaterals, and pitch decks designed to capture attention and communicate value.
+                        </p>
+                        <a href="https://wa.me/923330405008" class="service-link" target="_blank" rel="noopener noreferrer">
+                            Inquire via WhatsApp
+                            <svg class="link-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                        </a>
+                    </div>
+
+                    <!-- Service 2 -->
+                    <div class="service-card">
+                        <div class="service-icon-wrapper">
+                            <!-- Branding SVG -->
+                            <svg class="service-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zm0 0h12a2 2 0 002-2v-4a2 2 0 00-2-2h-2.343M11 7.343l1.657-1.657a2 2 0 012.828 0l2.829 2.829a2 2 0 010 2.828l-8.486 8.485M7 17h.01" />
+                            </svg>
+                        </div>
+                        <h3 class="service-card-title">Branding</h3>
+                        <p class="service-card-text">
+                            Logos, style guides, font systems, and identity kits that give your brand a professional, premium voice in a crowded market.
+                        </p>
+                        <a href="https://wa.me/923330405008" class="service-link" target="_blank" rel="noopener noreferrer">
+                            Inquire via WhatsApp
+                            <svg class="link-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                        </a>
+                    </div>
+
+                    <!-- Service 3 -->
+                    <div class="service-card">
+                        <div class="service-icon-wrapper">
+                            <!-- Social Media Marketing SVG -->
+                            <svg class="service-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M8.684 10.742l8.904-4.452M8.684 13.258l8.904 4.452M12 21a9 9 0 110-18 9 9 0 010 18zM12 7a2 2 0 110-4 2 2 0 010 4zm0 10a2 2 0 110-4 2 2 0 010 4zm-7-5a2 2 0 110-4 2 2 0 010 4z" />
+                            </svg>
+                        </div>
+                        <h3 class="service-card-title">Social Media Marketing</h3>
+                        <p class="service-card-text">
+                            Strategic planning, content scheduling, and engagement setups designed to organically grow and retain your target client base.
+                        </p>
+                        <a href="https://wa.me/923330405008" class="service-link" target="_blank" rel="noopener noreferrer">
+                            Inquire via WhatsApp
+                            <svg class="link-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                        </a>
+                    </div>
+
+                    <!-- Service 4 -->
+                    <div class="service-card">
+                        <div class="service-icon-wrapper">
+                            <!-- Website Development SVG -->
+                            <svg class="service-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
+                            </svg>
+                        </div>
+                        <h3 class="service-card-title">Website Development</h3>
+                        <p class="service-card-text">
+                            Blazing-fast, SEO-optimized, responsive custom websites built with clean code and structured specifically to maximize conversions.
+                        </p>
+                        <a href="https://wa.me/923330405008" class="service-link" target="_blank" rel="noopener noreferrer">
+                            Inquire via WhatsApp
+                            <svg class="link-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                        </a>
+                    </div>
+
+                    <!-- Service 5 -->
+                    <div class="service-card">
+                        <div class="service-icon-wrapper">
+                            <!-- WordPress SVG -->
+                            <svg class="service-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+                            </svg>
+                        </div>
+                        <h3 class="service-card-title">WordPress Websites</h3>
+                        <p class="service-card-text">
+                            Professional, easily editable, and highly scalable custom WordPress websites designed to be handed off seamlessly to your team.
+                        </p>
+                        <a href="https://wa.me/923330405008" class="service-link" target="_blank" rel="noopener noreferrer">
+                            Inquire via WhatsApp
+                            <svg class="link-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                        </a>
+                    </div>
+
+                    <!-- Service 6 -->
+                    <div class="service-card">
+                        <div class="service-icon-wrapper">
+                            <!-- App Development SVG -->
+                            <svg class="service-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z" />
+                            </svg>
+                        </div>
+                        <h3 class="service-card-title">App Development</h3>
+                        <p class="service-card-text">
+                            Modern cross-platform mobile apps for iOS and Android, focusing on intuitive UX, smooth performance, and clean design systems.
+                        </p>
+                        <a href="https://wa.me/923330405008" class="service-link" target="_blank" rel="noopener noreferrer">
+                            Inquire via WhatsApp
+                            <svg class="link-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Our Process Section -->
+        <section id="process" class="process-section">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-subtitle">Our Process</span>
+                    <h2 class="section-title">How We Work</h2>
+                </div>
+                
+                <div class="process-flow-v2">
+                    <!-- Connecting Line -->
+                    <div class="process-line-track">
+                        <div class="process-line-fill" id="process-line-fill"></div>
+                    </div>
+                    
+                    <!-- Step 1 -->
+                    <div class="process-step-v2 reveal-init" data-step="1">
+                        <div class="step-icon-circle">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z" />
+                            </svg>
+                        </div>
+                        <div class="process-step-text">
+                            <div class="step-num-large" data-val="1">00</div>
+                            <h3 class="step-title-v2">Brief</h3>
+                            <p class="step-desc-v2">We listen first. You walk us through your goals, audience, and what success looks like for your business.</p>
+                        </div>
+                    </div>
+
+                    <!-- Step 2 -->
+                    <div class="process-step-v2 reveal-init" data-step="2">
+                        <div class="step-icon-circle">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7" />
+                            </svg>
+                        </div>
+                        <div class="process-step-text">
+                            <div class="step-num-large" data-val="2">00</div>
+                            <h3 class="step-title-v2">Strategy</h3>
+                            <p class="step-desc-v2">We map out the roadmap — which channels, what content, what timeline, and exactly how we'll move the needle.</p>
+                        </div>
+                    </div>
+
+                    <!-- Step 3 -->
+                    <div class="process-step-v2 reveal-init" data-step="3">
+                        <div class="step-icon-circle">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M15.232 5.232l3.536 3.536m-2.036-5.036a2.5 2.5 0 113.536 3.536L6.5 21.036H3v-3.572L16.732 3.732z" />
+                            </svg>
+                        </div>
+                        <div class="process-step-text">
+                            <div class="step-num-large" data-val="3">00</div>
+                            <h3 class="step-title-v2">Create</h3>
+                            <p class="step-desc-v2">Design, copy, video, code — whatever the deliverable, we produce it to a premium standard with your brand voice.</p>
+                        </div>
+                    </div>
+
+                    <!-- Step 4 -->
+                    <div class="process-step-v2 reveal-init" data-step="4">
+                        <div class="step-icon-circle">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                            </svg>
+                        </div>
+                        <div class="process-step-text">
+                            <div class="step-num-large" data-val="4">00</div>
+                            <h3 class="step-title-v2">Launch</h3>
+                            <p class="step-desc-v2">Everything goes live, properly. No rushed handoffs, no missing pieces. We handle the execution end to end.</p>
+                        </div>
+                    </div>
+
+                    <!-- Step 5 -->
+                    <div class="process-step-v2 reveal-init" data-step="5">
+                        <div class="step-icon-circle">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 002 2h2a2 2 0 002-2z" />
+                            </svg>
+                        </div>
+                        <div class="process-step-text">
+                            <div class="step-num-large" data-val="5">00</div>
+                            <h3 class="step-title-v2">Grow</h3>
+                            <p class="step-desc-v2">We analyse performance, double down on what's working, and continuously optimize to compound results over time.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="section-divider"></div>
+        </section>
+
+        <!-- Our Work Section (Horizontal Scroll) -->
+        <section id="work-section" class="work-section">
+            <div id="work-sticky" class="work-sticky">
+                <!-- Fixed Section Label -->
+                <div class="work-section-label">OUR WORK</div>
+                
+                <div id="work-track" class="work-track">
+                    <!-- Panel 1: UF Makeup -->
+                    <div class="work-panel" data-index="1">
+                        <div class="panel-bg-num">01</div>
+                        <div class="panel-container">
+                            <div class="panel-left">
+                                <span class="panel-label">SOCIAL MEDIA MANAGEMENT</span>
+                                <h2>UF Makeup</h2>
+                                <p class="panel-desc">Built a stronger, more professional social presence across Instagram & Facebook.</p>
+                                <div class="panel-stat-line">Improved posting consistency</div>
+                                <a href="case-studies/uf-makeup.html" class="panel-link">View Case Study →</a>
+                            </div>
+                            <div class="panel-right">
+                                <div class="panel-visual-placeholder">
+                                    <div class="visual-abstract-shape shape-1"></div>
+                                    <div class="visual-card-overlay">
+                                        <div class="visual-tag-pills">
+                                            <span class="visual-pill">Social Media</span>
+                                            <span class="visual-pill">Content Strategy</span>
+                                        </div>
+                                        <div class="visual-skills-list">
+                                            <span>✓ Monthly Calendars</span>
+                                            <span>✓ Reel Editing</span>
+                                            <span>✓ Weekly Analysis</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Panel 2: Visa Agency -->
+                    <div class="work-panel" data-index="2">
+                        <div class="panel-bg-num">02</div>
+                        <div class="panel-container">
+                            <div class="panel-left">
+                                <span class="panel-label">YOUTUBE & CONTENT MANAGEMENT</span>
+                                <h2>Visa Agency</h2>
+                                <p class="panel-desc">Established a stronger educational presence online.</p>
+                                <div class="panel-stat-line">Established YouTube authority</div>
+                                <a href="case-studies/visa-agency.html" class="panel-link">View Case Study →</a>
+                            </div>
+                            <div class="panel-right">
+                                <div class="panel-visual-placeholder">
+                                    <div class="visual-abstract-shape shape-2"></div>
+                                    <div class="visual-card-overlay">
+                                        <div class="visual-tag-pills">
+                                            <span class="visual-pill">YouTube</span>
+                                            <span class="visual-pill">Video Production</span>
+                                        </div>
+                                        <div class="visual-skills-list">
+                                            <span>✓ Script Planning</span>
+                                            <span>✓ Thumbnail Design</span>
+                                            <span>✓ Channel SEO</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Panel 3: Iqra University -->
+                    <div class="work-panel" data-index="3">
+                        <div class="panel-bg-num">03</div>
+                        <div class="panel-container">
+                            <div class="panel-left">
+                                <span class="panel-label">SOCIAL & PAID ADS</span>
+                                <h2>Iqra University</h2>
+                                <p class="panel-desc">Increased visibility and supported student inquiry generation.</p>
+                                <div class="panel-stat-line">Boosted reach & inquiry volume</div>
+                                <a href="case-studies/iqra-university.html" class="panel-link">View Case Study →</a>
+                            </div>
+                            <div class="panel-right">
+                                <div class="panel-visual-placeholder">
+                                    <div class="visual-abstract-shape shape-3"></div>
+                                    <div class="visual-card-overlay">
+                                        <div class="visual-tag-pills">
+                                            <span class="visual-pill">Paid Ads</span>
+                                            <span class="visual-pill">Campaign Strategy</span>
+                                        </div>
+                                        <div class="visual-skills-list">
+                                            <span>✓ Targeted Campaigns</span>
+                                            <span>✓ Student Reels</span>
+                                            <span>✓ Lead Analytics</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Panel 4: The Academy -->
+                    <div class="work-panel" data-index="4">
+                        <div class="panel-bg-num">04</div>
+                        <div class="panel-container">
+                            <div class="panel-left">
+                                <span class="panel-label">SOCIAL MEDIA & ADVERTISING</span>
+                                <h2>The Academy</h2>
+                                <p class="panel-desc">Increased engagement + certificates of recognition received.</p>
+                                <div class="panel-stat-line">Certificates of recognition received</div>
+                                <a href="case-studies/the-academy.html" class="panel-link">View Case Study →</a>
+                            </div>
+                            <div class="panel-right">
+                                <div class="panel-visual-placeholder">
+                                    <div class="visual-abstract-shape shape-4"></div>
+                                    <div class="visual-card-overlay">
+                                        <div class="visual-tag-pills">
+                                            <span class="visual-pill">Social Ads</span>
+                                            <span class="visual-pill">Branding</span>
+                                        </div>
+                                        <div class="visual-skills-list">
+                                            <span>✓ Creative Designs</span>
+                                            <span>✓ Enrollment Ads</span>
+                                            <span>✓ Copywriting</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Panel 5: Wondershare Filmora -->
+                    <div class="work-panel" data-index="5">
+                        <div class="panel-bg-num">05</div>
+                        <div class="panel-container">
+                            <div class="panel-left">
+                                <span class="panel-label">VIDEO EDITING & CONTENT</span>
+                                <h2>Wondershare Filmora</h2>
+                                <p class="panel-desc">Delivered professional content for an international software brand.</p>
+                                <div class="panel-stat-line">Global brand tutorial production</div>
+                                <a href="case-studies/wondershare-filmora.html" class="panel-link">View Case Study →</a>
+                            </div>
+                            <div class="panel-right">
+                                <div class="panel-visual-placeholder">
+                                    <div class="visual-abstract-shape shape-5"></div>
+                                    <div class="visual-card-overlay">
+                                        <div class="visual-tag-pills">
+                                            <span class="visual-pill">Video Editing</span>
+                                            <span class="visual-pill">Tutorial Creation</span>
+                                        </div>
+                                        <div class="visual-skills-list">
+                                            <span>✓ Promotional Stories</span>
+                                            <span>✓ Feature Tutorials</span>
+                                            <span>✓ High-Quality Edits</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Panel 6: CFO Services -->
+                    <div class="work-panel" data-index="6">
+                        <div class="panel-bg-num">06</div>
+                        <div class="panel-container">
+                            <div class="panel-left">
+                                <span class="panel-label">LINKEDIN & B2B MARKETING</span>
+                                <h2>CFO Services</h2>
+                                <p class="panel-desc">Enhanced professional online presence among business audiences.</p>
+                                <div class="panel-stat-line">Enhanced executive visibility</div>
+                                <a href="case-studies/cfo-services.html" class="panel-link">View Case Study →</a>
+                            </div>
+                            <div class="panel-right">
+                                <div class="panel-visual-placeholder">
+                                    <div class="visual-abstract-shape shape-6"></div>
+                                    <div class="visual-card-overlay">
+                                        <div class="visual-tag-pills">
+                                            <span class="visual-pill">LinkedIn</span>
+                                            <span class="visual-pill">B2B Marketing</span>
+                                        </div>
+                                        <div class="visual-skills-list">
+                                            <span>✓ Professional Content</span>
+                                            <span>✓ Executive Branding</span>
+                                            <span>✓ Lead Generation</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Panel 7: MAK Personal Brand -->
+                    <div class="work-panel" data-index="7">
+                        <div class="panel-bg-num">07</div>
+                        <div class="panel-container">
+                            <div class="panel-left">
+                                <span class="panel-label">PERSONAL BRANDING & YOUTUBE</span>
+                                <h2>MAK Personal Brand</h2>
+                                <p class="panel-desc">Built a foundation for long-term personal brand growth.</p>
+                                <div class="panel-stat-line">Unified brand & YouTube optimization</div>
+                                <a href="case-studies/mak-personal-brand.html" class="panel-link">View Case Study →</a>
+                            </div>
+                            <div class="panel-right">
+                                <div class="panel-visual-placeholder">
+                                    <div class="visual-abstract-shape shape-7"></div>
+                                    <div class="visual-card-overlay">
+                                        <div class="visual-tag-pills">
+                                            <span class="visual-pill">Branding</span>
+                                            <span class="visual-pill">YouTube Growth</span>
+                                        </div>
+                                        <div class="visual-skills-list">
+                                            <span>✓ Visual Identity</span>
+                                            <span>✓ YouTube Optimization</span>
+                                            <span>✓ Content Strategy</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Progress Bar Indicator -->
+                <div class="work-progress-container">
+                    <div class="work-progress-bar" id="work-progress-bar"></div>
+                    <div class="work-counter" id="work-counter">01 / 07</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Digivolve Section -->
+        <section id="why-us" class="why-section">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-subtitle">Why Choose Us</span>
+                    <h2 class="section-title">Built for Growing Businesses & Startups</h2>
+                    <p class="section-description">
+                        We know that startups don't need slow agency processes or confusing tech jargon. We deliver results, fast.
+                    </p>
+                </div>
+                <div class="why-grid">
+                    <!-- Value 1 -->
+                    <div class="why-card">
+                        <div class="why-icon-badge">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 010 18z" />
+                            </svg>
+                        </div>
+                        <h3 class="why-card-title">Affordable for Startups</h3>
+                        <p class="why-card-text">High-end marketing and development scaled down to SME budgets. Clear pricing plans without surprise costs or hidden retainers.</p>
+                    </div>
+                    <!-- Value 2 -->
+                    <div class="why-card">
+                        <div class="why-icon-badge">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" />
+                            </svg>
+                        </div>
+                        <h3 class="why-card-title">One Team, All Needs</h3>
+                        <p class="why-card-text">From logos and social media creatives to complex websites and custom mobile apps. Skip managing multiple freelancers.</p>
+                    </div>
+                    <!-- Value 3 -->
+                    <div class="why-card">
+                        <div class="why-icon-badge">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                            </svg>
+                        </div>
+                        <h3 class="why-card-title">Rapid Turnaround</h3>
+                        <p class="why-card-text">SMEs need speed to beat competitors. We build with modern, efficient frameworks that let us launch your assets in record time.</p>
+                    </div>
+                    <!-- Value 4 -->
+                    <div class="why-card">
+                        <div class="why-icon-badge">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M18.364 5.636l-3.536 3.536m0 5.656l3.536 3.536M9.172 9.172L5.636 5.636m3.536 9.192l-3.536 3.536M21 12a9 9 0 11-18 0 9 9 0 010 18zm-5-7a4 4 0 11-8 0 4 4 0 018 0z" />
+                            </svg>
+                        </div>
+                        <h3 class="why-card-title">Dedicated Support</h3>
+                        <p class="why-card-text">You work directly with the designers and developers building your project. No complex ticketing portals or slow account managers.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="section-divider"></div>
+        </section>
+
+
+
+        <!-- Testimonials Section -->
+        <section id="testimonials" class="testimonials-section">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-subtitle">Testimonials</span>
+                    <h2 class="section-title">What Our Clients Say</h2>
+                    <p class="section-description">
+                        We partner with ambitious startups and small businesses. Here is how they describe their experience working with us.
+                    </p>
+                </div>
+                
+                <!-- Carousel Container -->
+                <div class="testimonials-carousel" id="testimonials-carousel">
+                    <div class="carousel-track-container">
+                        <div class="carousel-track" id="carousel-track">
+                            <!-- Slide 1 -->
+                            <div class="carousel-slide">
+                                <div class="testimonial-card">
+                                    <div class="testimonial-rating">
+                                        <svg fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                                        <svg fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                                        <svg fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                                        <svg fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                                        <svg fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                                    </div>
+                                    <p class="testimonial-quote">
+                                        "Digivolve completely transformed our brand assets and delivered a conversion-optimized marketing website in under two weeks. Our inbound lead conversions jumped by 42% in the first month."
+                                    </p>
+                                    <div class="testimonial-author">
+                                        <div class="author-avatar-placeholder">SK</div>
+                                        <div class="author-info">
+                                            <h4 class="author-name">Salman Khan</h4>
+                                            <span class="author-title">Founder, SwiftSaaS</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Slide 2 -->
+                            <div class="carousel-slide">
+                                <div class="testimonial-card">
+                                    <div class="testimonial-rating">
+                                        <svg fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                                        <svg fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                                        <svg fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                                        <svg fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                                        <svg fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                                    </div>
+                                    <p class="testimonial-quote">
+                                        "Working with Digivolve was a breath of fresh air. They don't speak in confusing jargon, their turnaround is fast, and they kept in sync with our team daily on WhatsApp. Highly recommended for growing brands."
+                                    </p>
+                                    <div class="testimonial-author">
+                                        <div class="author-avatar-placeholder">AM</div>
+                                        <div class="author-info">
+                                            <h4 class="author-name">Ayesha Malik</h4>
+                                            <span class="author-title">Co-Founder, Bloom Commerce</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Slide 3 -->
+                            <div class="carousel-slide">
+                                <div class="testimonial-card">
+                                    <div class="testimonial-rating">
+                                        <svg fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                                        <svg fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                                        <svg fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                                        <svg fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                                        <svg fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                                    </div>
+                                    <p class="testimonial-quote">
+                                        "Our business needed a scalable WordPress site to capture client leads. Digivolve exceeded expectations, delivering a super responsive platform that matches our vision. Their direct communication was outstanding."
+                                    </p>
+                                    <div class="testimonial-author">
+                                        <div class="author-avatar-placeholder">ZH</div>
+                                        <div class="author-info">
+                                            <h4 class="author-name">Zain Hashmi</h4>
+                                            <span class="author-title">Director, Nova Logistics</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Carousel Controls -->
+                    <button class="carousel-arrow prev" id="carousel-prev" aria-label="Previous Testimonial">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M15 19l-7-7 7-7"></path></svg>
+                    </button>
+                    <button class="carousel-arrow next" id="carousel-next" aria-label="Next Testimonial">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7"></path></svg>
+                    </button>
+                    <div class="carousel-dots" id="carousel-dots">
+                        <span class="carousel-dot active" data-slide="0"></span>
+                        <span class="carousel-dot" data-slide="1"></span>
+                        <span class="carousel-dot" data-slide="2"></span>
+                    </div>
+                </div>
+
+                <!-- Infinite Logo Marquee -->
+                <div class="logo-marquee reveal-init">
+                    <div class="logo-marquee-track">
+                        <div class="logo-block"><span>Apex</span></div>
+                        <div class="logo-block"><span>Bloom</span></div>
+                        <div class="logo-block"><span>Swift</span></div>
+                        <div class="logo-block"><span>Zen</span></div>
+                        <div class="logo-block"><span>Pulse</span></div>
+                        <!-- Duplicates for Infinite Loop -->
+                        <div class="logo-block"><span>Apex</span></div>
+                        <div class="logo-block"><span>Bloom</span></div>
+                        <div class="logo-block"><span>Swift</span></div>
+                        <div class="logo-block"><span>Zen</span></div>
+                        <div class="logo-block"><span>Pulse</span></div>
+                    </div>
+                </div>
+            </div>
+            <div class="section-divider"></div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section">
+            <div class="section-container">
+                <div class="contact-card-box">
+                    <div class="contact-bg-glow"></div>
+                    <div class="contact-content-wrapper">
+                        <span class="contact-badge">Start Your Digital Transformation</span>
+                        <h2 class="contact-title">Ready to digivolve your brand?</h2>
+                        <p class="contact-text">
+                            Skip the long email chains. Start the conversation right now on WhatsApp. Get a free, honest consultation tailored specifically to your business goals.
+                        </p>
+                        <div class="contact-actions">
+                            <a href="https://wa.me/923330405008" class="btn btn-primary btn-lg" target="_blank" rel="noopener noreferrer">
+                                <svg class="btn-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" fill="currentColor">
+                                    <path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7 .9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/>
+                                </svg>
+                                Chat on WhatsApp
+                            </a>
+                        </div>
+                        <div class="contact-secondary">
+                            <span>Or write us directly at:</span>
+                            <a href="mailto:hello@digivolve.agency" class="contact-email">hello@digivolve.agency</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <div class="logo-wrapper">
+                    <img src="assets/logo.jpg" alt="Digivolve Logo" class="logo-img">
+                    <span class="logo-text">Digivolve</span>
+                </div>
+                <p class="footer-tagline">Helping your business digivolve.</p>
+                <p class="footer-desc">Premium marketing and development tailored specifically for startups and growing small businesses.</p>
+            </div>
+            
+            <div class="footer-links-group">
+                <h4 class="footer-title">Agency</h4>
+                <ul class="footer-links">
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#why-us">Why Us</a></li>
+                    <li><a href="#process">Our Process</a></li>
+                    <li><a href="#work-section">Our Work</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-links-group">
+                <h4 class="footer-title">Contact</h4>
+                <ul class="footer-links">
+                    <li><a href="https://wa.me/923330405008" target="_blank" rel="noopener noreferrer">WhatsApp Chat</a></li>
+                    <li><a href="mailto:hello@digivolve.agency">hello@digivolve.agency</a></li>
+                    <li><span class="footer-address">Karachi, Pakistan</span></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="footer-bottom-container">
+                <p class="footer-copy">&copy; 2026 Digivolve. All rights reserved.</p>
+                <div class="footer-socials">
+                    <a href="#" aria-label="LinkedIn" class="social-link">LinkedIn</a>
+                    <a href="#" aria-label="Twitter" class="social-link">Twitter</a>
+                    <a href="#" aria-label="Instagram" class="social-link">Instagram</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- Custom Cursor DOM Elements -->
+    <div class="custom-cursor-dot" id="cursor-dot"></div>
+    <div class="custom-cursor-ring" id="cursor-ring"></div>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
